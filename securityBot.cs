@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace POE
 {
@@ -79,7 +80,7 @@ namespace POE
             }
         };
 
-        public CybersecurityBot(UserProfile profile, ActivityLogger activityLogger)
+        public securityBot(UserProfile profile, ActivityLogger activityLogger)
         {
             userProfile = profile;
             logger = activityLogger;
