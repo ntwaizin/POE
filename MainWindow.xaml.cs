@@ -68,7 +68,7 @@ namespace POE
                         bitmap.UriSource = new Uri(path);
                         bitmap.CacheOption = BitmapCacheOption.OnLoad;
                         bitmap.EndInit();
-                        imgLogo.Source = bitmap;
+                        LOGO.Source = bitmap;
                         break;
                     }
                 }
@@ -81,7 +81,7 @@ namespace POE
             try
             {
                 string exeDir = AppDomain.CurrentDomain.BaseDirectory;
-                string[] paths = { Path.Combine(exeDir, "sound.wav"), Path.Combine(exeDir, "Assets", "sound.wav") };
+                string[] paths = { Path.Combine(exeDir, "greeting.wav"), Path.Combine(exeDir, "Assets", "greeting.wav") };
                 foreach (string path in paths)
                 {
                     if (File.Exists(path))
