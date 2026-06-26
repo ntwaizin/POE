@@ -57,6 +57,7 @@
     </ApplicationDefinition>
     <Compile Include="ActivityLogger.cs" />
     <Compile Include="DatabaseHelper.cs" />
+    <Compile Include="QuizQuestion.cs" />
     <Compile Include="securityBot.cs" />
     <Compile Include="TaskItem.cs" />
     <Compile Include="UserProfile.cs" />
