@@ -6,13 +6,13 @@ namespace POE
 {
     public class DatabaseHelper
     {
-        // ============================================================
+        // ******************************************************
         // YOUR MySQL CREDENTIALS
         // Username:ST10488958
         // Password: @Noluthando1
-        // ============================================================
+        // ******************************************************
         private string connectionString = "Server=localhost;Database=security_bot;Uid=ST10488958;Pwd=@Noluthando1;";
-        // ============================================================
+        // ******************************************************
 
         public DatabaseHelper()
         {
